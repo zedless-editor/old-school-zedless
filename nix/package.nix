@@ -36,6 +36,7 @@
   libXext,
   testers,
   writableTmpDirAsHomeHook,
+  mold-wrapped,
   withGLES ? false,
   buildRemoteServer ? true,
 }:
@@ -91,6 +92,7 @@ rustPlatform.buildRustPackage {
     protobuf
     rustPlatform.bindgenHook
     cargo-about
+    mold-wrapped
   ]
   ++ lib.optionals stdenv.hostPlatform.isDarwin [ cargo-bundle ];
 
@@ -140,6 +142,7 @@ rustPlatform.buildRustPackage {
             gpu-lib
           ]
         }"
+        "-C link-arg=-fuse-ld=mold"
       ]
       ++ lib.optional withGLES "--cfg gles"
     );
