@@ -1,5 +1,8 @@
 # Zedless
 
+> [!WARNING]
+> New repository: https://github.com/zedless-editor/zedless
+
 This is Zedless, a fork of Zed that's designed to be privacy-friendly and local-first.
 
 Zedless is currently work-in-progress. Feel free to contribute!
